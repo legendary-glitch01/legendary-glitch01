@@ -1,16 +1,15 @@
 ## Hi there 👋
+## 💻 Software Developer | AI Enthusiast
 
-<!--
-**legendary-glitch01/legendary-glitch01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developing smarter solutions for a connected world. 
 
-Here are some ideas to get you started:
+- 🔭 Currently building **Smart Class AI** with Gemini Pro.
+- 🌱 Learning deep integration of LLMs in web environments.
+- 💬 Ask me about: **AI in Education, JavaScript, and Tanzania's Tech Growth.**
+- ⚡ Fun fact: I believe a "glitch" is just an opportunity to find a better solution.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio Coming Soon] | [LinkedIn](soon it will be here)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=legendary-glitch01&show_icons=true&theme=tokyonight" alt="Legendary Glitch's Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=legendary-glitch01&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
