@@ -125,7 +125,7 @@ Not every student can afford a private tutor. **Smarter Tanzania** gives them on
 ## 📊 GitHub in numbers
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=legendary-glitch01&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d0b1e&title_color=ff2e88&icon_color=8b5cf6&text_color=c9c7e0&border_color=2a2350" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=legendary-glitch01&show_icons=true&bg_color=0d0b1e&title_color=ff2e88&icon_color=8b5cf6&text_color=c9c7e0&border_color=2a2350" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=legendary-glitch01&layout=compact&bg_color=0d0b1e&title_color=ff2e88&text_color=c9c7e0&border_color=2a2350" alt="Top languages"/>
 </p>
 <p align="center">
