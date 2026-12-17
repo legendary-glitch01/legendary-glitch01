@@ -45,8 +45,6 @@ mission:   "technology that lifts people up — including the ones the market fo
 
 ### 🏡 Dalali Faster — *the digital dalali for East Africa*
 
-<a href="https://github.com/legendary-glitch01/dalali_faster"><img align="right" width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=legendary-glitch01&repo=dalali_faster&bg_color=0d0b1e&title_color=ff2e88&icon_color=8b5cf6&text_color=c9c7e0&border_color=2a2350" alt="Dalali Faster"/></a>
-
 Finding a plot, a room or a car in Tanzania usually means phone calls, middlemen and guesswork about price. **Dalali Faster** puts it all in one trusted place — **plots & land, stays & hotels, and cars**, priced in Tanzanian shillings.
 
 - 🧑‍🤝‍🧑 **Three kinds of accounts** — clients, dalalis (agents) and enterprises, each with their own dashboard
@@ -60,14 +58,12 @@ Finding a plot, a room or a car in Tanzania usually means phone calls, middlemen
 
 `Django 6` · `DRF` · `Google Gemini` · `PostgreSQL` · `WhiteNoise` · `Gunicorn` · `Render`
 
-<br clear="right"/>
+<p align="center"><a href="https://github.com/legendary-glitch01/dalali_faster"><img width="460" src="https://github-readme-stats.vercel.app/api/pin/?username=legendary-glitch01&repo=dalali_faster&bg_color=0d0b1e&title_color=ff2e88&icon_color=8b5cf6&text_color=c9c7e0&border_color=2a2350" alt="Dalali Faster"/></a></p>
+
 
 ### 📈 Legend Bot — *an algorithmic trading engine that has to prove itself first*
 
 A production-grade, multi-market trading system for **MetaTrader 5**, written in Python. It doesn't guess — every strategy has to survive years of real broker data before it may trade.
-
-<table>
-<tr><td>
 
 **What it does**
 - 🧠 **Trend Rider** strategy — a Donchian / Turtle-style breakout system on 4-hour charts that lets winners run
@@ -76,8 +72,6 @@ A production-grade, multi-market trading system for **MetaTrader 5**, written in
 - 🤖 **AI research** — integrated the *Kronos* forecasting foundation model and measured it honestly
 - 📱 **Control Center** — neon live dashboard, phone access with PIN, push alerts, self-healing reconnects
 - ✅ **88 automated tests** · security-scanned with Bandit, pip-audit and detect-secrets
-
-</td><td>
 
 **The honest lab notebook** 🧪
 
@@ -90,8 +84,6 @@ A production-grade, multi-market trading system for **MetaTrader 5**, written in
 
 *Two of my own strategies failed the test — so they were deleted, not deployed. That's the job.*
 
-</td></tr>
-</table>
 
 > 🔒 Source is private while it runs a **4-week live forward test** (Dec 2026 → Jan 2027). Results will be published here — wins and losses.
 
@@ -99,13 +91,12 @@ A production-grade, multi-market trading system for **MetaTrader 5**, written in
 
 ### 🎓 Smarter Tanzania — *AI tutoring for every student*
 
-<a href="https://github.com/legendary-glitch01/smarter-tanzania-"><img align="right" width="420" src="https://github-readme-stats.vercel.app/api/pin/?username=legendary-glitch01&repo=smarter-tanzania-&bg_color=0d0b1e&title_color=ff2e88&icon_color=8b5cf6&text_color=c9c7e0&border_color=2a2350" alt="Smarter Tanzania"/></a>
-
 Not every student can afford a private tutor. **Smarter Tanzania** gives them one: a smart tutoring chat powered by **Google Gemini**, built for the Tanzanian curriculum and for learners who think in Kiswahili as well as English.
 
 `Django` · `Google Gemini Pro` · `HTML/CSS`
 
-<br clear="right"/>
+<p align="center"><a href="https://github.com/legendary-glitch01/smarter-tanzania-"><img width="460" src="https://github-readme-stats.vercel.app/api/pin/?username=legendary-glitch01&repo=smarter-tanzania-&bg_color=0d0b1e&title_color=ff2e88&icon_color=8b5cf6&text_color=c9c7e0&border_color=2a2350" alt="Smarter Tanzania"/></a></p>
+
 
 <br/>
 
